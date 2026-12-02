@@ -1,0 +1,132 @@
+{
+ "id": "w126",
+ "repo": "hari-gire",
+ "repository": "https://github.com/boku-kai/hari-gire",
+ "title": "針切 (和泉式部続集切)",
+ "writer": "伝藤原行成",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/074.jpg",
+     "thumb": "ndl/1017892/thumbs/074.jpg",
+     "frame": 74,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000074",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      664,
+      464,
+      1120,
+      1592
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1141978",
+   "title": "友鏡",
+   "year": 1941,
+   "source": "https://dl.ndl.go.jp/pid/1141978",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1141978/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1141978/images/014.jpg",
+     "thumb": "ndl/1141978/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1141978/R0000014",
+     "width": 3566,
+     "height": 2768,
+     "rect": [
+      736,
+      516,
+      800,
+      1908
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/024.jpg",
+     "thumb": "ndl/1179359/thumbs/024.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000024",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      1058,
+      980,
+      2340,
+      3198
+     ]
+    },
+    {
+     "file": "ndl/1179359/images/025.jpg",
+     "thumb": "ndl/1179359/thumbs/025.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000025",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      878,
+      991,
+      2269,
+      3153
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/068.jpg",
+     "thumb": "ndl/1907743/thumbs/068.jpg",
+     "frame": 68,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000068",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      494,
+      596,
+      1636,
+      2356
+     ]
+    }
+   ]
+  }
+ ]
+}
